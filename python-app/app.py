@@ -118,7 +118,7 @@ PAGE = """
       statusEl.textContent = "Press Arrow Keys or WASD to start";
       food = randomFood();
       clearInterval(timer);
-      timer = setInterval(tick, 110);
+      timer = setInterval(tick, 250);
       draw();
     }
 
